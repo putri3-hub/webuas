@@ -1,0 +1,8 @@
+{
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.root": "/",
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "files.associations": { "*.js": "javascript" },
+  "python.defaultInterpreterPath": "python"
+}

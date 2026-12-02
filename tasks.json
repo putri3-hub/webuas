@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Hitung ulang data (analysis.py)", "type": "shell", "command": "python analysis.py", "problemMatcher": [] },
+    { "label": "Buat ulang gambar ilustrasi", "type": "shell", "command": "python scripts/make_images.py", "problemMatcher": [] }
+  ]
+}
